@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juan Miguel Vásquez | Chef</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    width:100%;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:grid;
+    place-items:center;
+    text-align:center;
+}
+
+.hero img{
+    width:180px;
+    border-radius:50%;
+    border:3px solid #38bdf8;
+    margin-top:20px;
+}
+
+/* SECTIONS */
+section{
+    padding:80px 10%;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#38bdf8;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* TARJETAS */
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    perspective:1000px;
+}
+
+.card-inner{
+    position:relative;
+    width:100%;
+    height:200px;
+    transition:transform 0.8s;
+    transform-style:preserve-3d;
+}
+
+.card:hover .card-inner{
+    transform:rotateY(180deg);
+}
+
+.card-front, .card-back{
+    position:absolute;
+    width:100%;
+    height:100%;
+    backface-visibility:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:15px;
+}
+
+.card-front{
+    background:#334155;
+}
+
+.card-back{
+    background:#38bdf8;
+    transform:rotateY(180deg);
+    color:black;
+}
+
+/* FORM */
+form{
+    display:grid;
+    gap:15px;
+}
+
+input, textarea{
+    padding:10px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    font-size:20px;
+    text-decoration:none;
+    box-shadow:0 0 10px #000;
+}
+
+/* ANIMACIONES SCROLL */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+
+.fade.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+    <h3>👨‍🍳 Juan</h3>
+    <div>
+        <a href="#sobre">Sobre mí</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <div>
+        <h1>Juan Miguel Vásquez Paxtor</h1>
+        <h3>Chef Profesional 👨‍🍳🔥</h3>
+        <img src="mi foto.avif" alt="">
+        <p>Pasión por la cocina moderna y tradicional</p>
+    </div>
+</div>
+
+<section id="sobre" class="fade">
+    <h2>👤 ¿Quién soy?</h2>
+    <p>Soy un chef apasionado por la gastronomía, especializado en crear experiencias culinarias únicas combinando sabores tradicionales con técnicas modernas.</p>
+</section>
+
+<section id="especialidades" class="fade">
+    <h2>🍽️ Especialidades</h2>
+    <div class="grid">
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">🍝 Cocina Italiana</div>
+                <div class="card-back">Pastas, pizzas y recetas auténticas</div>
+            </div>
+        </div>
+
+```
+    <div class="card">
+        <div class="card-inner">
+            <div class="card-front">🔥 Parrilla</div>
+            <div class="card-back">Carnes al carbón y cortes premium</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-inner">
+            <div class="card-front">🍰 Postres</div>
+            <div class="card-back">Repostería fina y creativa</div>
+        </div>
+    </div>
+</div>
+```
+
+</section>
+
+<section id="proyectos" class="fade">
+    <h2>🚀 Proyectos</h2>
+    <div class="grid">
+        <div class="card">Restaurante gourmet 🍴</div>
+        <div class="card">Eventos privados 🎉</div>
+        <div class="card">Clases de cocina 👨‍🏫</div>
+    </div>
+</section>
+
+<section class="fade">
+    <h2>🎯 Misión</h2>
+    <p>Brindar experiencias gastronómicas inolvidables con calidad y creatividad.</p>
+
+```
+<h2>👁️ Visión</h2>
+<p>Ser reconocido como un chef innovador a nivel nacional e internacional.</p>
+```
+
+</section>
+
+<section id="contacto" class="fade">
+    <h2>📩 Contacto</h2>
+    <form>
+        <input type="text" placeholder="Tu nombre">
+        <input type="email" placeholder="Tu correo">
+        <textarea placeholder="Escribe tu mensaje"></textarea>
+        <button>Enviar ✉️</button>
+    </form>
+</section>
+
+<a class="whatsapp" href="https://wa.me/50239098897" target="_blank">💬</a>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+    faders.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 100){
+            el.classList.add('visible');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
